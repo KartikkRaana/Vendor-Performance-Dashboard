@@ -5,7 +5,8 @@ executives monitor and analyze vendor performance across
 multiple regions and KPIs.
 
 ## 📊 Dashboard Preview
-(add your screenshot here)
+<img width="1326" height="751" alt="vendor_performance" src="https://github.com/user-attachments/assets/8b51ca52-29f8-4c22-8588-2d30204ee636" />
+
 
 ## 🛠️ Tools & Technologies Used
 | Tool     | Purpose                          |
